@@ -1,0 +1,28 @@
+INSTRUCCIONES PARA USAR EN DREAMWEAVER
+
+1. Abre la carpeta completa "nexa-creative-landing" en Dreamweaver.
+2. Mantén esta estructura:
+
+   index.html
+   styles.css
+   script.js
+   assets/
+     logo-nexa-creative.png
+     logo-nexa-creative-footer.png
+     logo-nexa-isotipo.png
+     hero-team.jpg
+     rocket-growth.jpg
+
+3. Edita textos, correo, teléfono y enlaces sociales desde index.html.
+4. Edita colores, espacios y tamaños desde styles.css.
+5. El formulario funciona de forma visual en esta versión estática: valida campos, muestra el bloque de gracias y guarda una copia local en el navegador.
+6. Para recibir registros reales, conecta el formulario a tu hosting, CRM, WhatsApp, Formspree, HubSpot u otro servicio de captación.
+
+BOTONES
+
+Los botones principales llevan al formulario inicial con el enlace #formulario:
+- Solicitar asesoría ahora
+- Enlaces de servicios del footer
+- Contacto del menú
+
+La acción de envío del formulario muestra la sección de agradecimiento dentro de la misma landing.

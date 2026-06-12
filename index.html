@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXA Creative ayuda a empresas y emprendedores a crecer con estrategia digital, branding, redes sociales, diseño web y publicidad digital.">
+  <title>NEXA Creative | Estrategia digital profesional</title>
+  <link rel="icon" type="image/png" href="assets/logo-nexa-isotipo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="NEXA Creative">
+      <img class="brand-logo" src="assets/logo-nexa-creative.png" alt="NEXA Creative">
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#formulario">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-team.jpg" alt="">
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <h1 id="hero-title">Impulsa tu negocio con una <span>estrategia digital</span> profesional</h1>
+          <p>En NEXA Creative ayudamos a empresas y emprendedores a mejorar su presencia digital, atraer más clientes y aumentar sus ventas con estrategias creativas y efectivas.</p>
+
+          <div class="hero-benefits" aria-label="Beneficios principales">
+            <article>
+              <svg class="line-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none">
+                <circle cx="30" cy="34" r="21" stroke="currentColor" stroke-width="5"></circle>
+                <circle cx="30" cy="34" r="10" stroke="currentColor" stroke-width="5"></circle>
+                <path d="M45 19 56 8M47 8h9v9" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M30 34 45 19" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+              </svg>
+              <strong>Más visibilidad</strong>
+              <small>para tu marca</small>
+            </article>
+            <article>
+              <svg class="line-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="10" stroke="currentColor" stroke-width="5"></circle>
+                <path d="M14 54c2-12 10-19 18-19s16 7 18 19" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+                <circle cx="15" cy="27" r="7" stroke="currentColor" stroke-width="4"></circle>
+                <circle cx="49" cy="27" r="7" stroke="currentColor" stroke-width="4"></circle>
+                <path d="M4 53c1-8 6-13 13-14M60 53c-1-8-6-13-13-14" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+              <strong>Atrae más</strong>
+              <small>clientes</small>
+            </article>
+            <article>
+              <svg class="line-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none">
+                <path d="M10 52h44" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M16 44V32M31 44V24M46 44V14" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+                <path d="m14 21 12-9 10 8 14-14" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M43 6h7v7" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <strong>Aumenta tus</strong>
+              <small>ventas</small>
+            </article>
+          </div>
+        </div>
+
+        <aside class="lead-card" id="formulario" aria-labelledby="form-title">
+          <h2 id="form-title">Solicita una asesoría gratuita</h2>
+          <p>Completa tus datos y nos pondremos en contacto contigo.</p>
+
+          <form class="lead-form" id="leadForm" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Nombre completo" required>
+              <span class="field-error">Ingresa tu nombre.</span>
+            </div>
+
+            <div class="field">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" autocomplete="email" placeholder="Correo electrónico" required>
+              <span class="field-error">Ingresa un correo válido.</span>
+            </div>
+
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="Teléfono" required>
+              <span class="field-error">Ingresa tu teléfono.</span>
+            </div>
+
+            <div class="field">
+              <label for="empresa">Nombre de empresa</label>
+              <input type="text" id="empresa" name="empresa" autocomplete="organization" placeholder="Nombre de empresa">
+            </div>
+
+            <div class="field">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Servicio de interés</option>
+                <option>Marketing Digital</option>
+                <option>Gestión de Redes Sociales</option>
+                <option>Diseño Gráfico</option>
+                <option>Branding</option>
+                <option>Desarrollo Web</option>
+                <option>Publicidad Digital</option>
+              </select>
+              <span class="field-error">Selecciona un servicio.</span>
+            </div>
+
+            <button class="primary-button" type="submit">
+              Quiero una asesoría gratuita
+              <span aria-hidden="true">›</span>
+            </button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="value-strip" aria-label="Diferenciales de NEXA Creative">
+      <div class="strip-item">
+        <svg class="mini-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none">
+          <path d="M9 35h8l19-19-8-8L9 27v8Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"></path>
+          <path d="m25 11 8 8M8 40h32" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path>
+        </svg>
+        <strong>Estrategias</strong>
+        <small>personalizadas</small>
+      </div>
+      <div class="strip-item">
+        <svg class="mini-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none">
+          <path d="M9 39V9M9 39h30" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path>
+          <path d="M16 31v-7M25 31V16M34 31V11" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path>
+          <path d="m16 18 7 5 12-13" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <strong>Resultados</strong>
+        <small>medibles</small>
+      </div>
+      <div class="strip-item">
+        <svg class="mini-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="15" r="8" stroke="currentColor" stroke-width="3.5"></circle>
+          <path d="M10 39c2-9 7-14 14-14s12 5 14 14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path>
+        </svg>
+        <strong>Atención</strong>
+        <small>personalizada</small>
+      </div>
+      <div class="strip-item">
+        <svg class="mini-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none">
+          <path d="M24 5 29 10l7 1 1 7 5 6-5 6-1 7-7 1-5 5-5-5-7-1-1-7-5-6 5-6 1-7 7-1 5-5Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"></path>
+          <path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <strong>Equipo creativo</strong>
+        <small>y profesional</small>
+      </div>
+    </section>
+
+    <section class="services-section" id="servicios" aria-labelledby="services-title">
+      <div class="section-heading">
+        <h2 id="services-title">Nuestros servicios</h2>
+        <p>Soluciones creativas para hacer crecer tu marca</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <svg class="service-icon" aria-hidden="true" viewBox="0 0 80 80" fill="none">
+            <path d="M14 45h13l30 14V21L27 35H14v10Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"></path>
+            <path d="m25 46 5 14h10l-7-14M61 32c5 4 5 16 0 20" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <h3>Marketing Digital</h3>
+          <p>Diseñamos estrategias digitales enfocadas en aumentar tu visibilidad y atraer más clientes.</p>
+        </article>
+        <article class="service-card">
+          <svg class="service-icon" aria-hidden="true" viewBox="0 0 80 80" fill="none">
+            <path d="M18 17h44c5 0 9 4 9 9v25c0 5-4 9-9 9H40L26 70V60h-8c-5 0-9-4-9-9V26c0-5 4-9 9-9Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"></path>
+            <path d="M40 49s-16-9-16-20c0-6 8-9 16-1 8-8 16-5 16 1 0 11-16 20-16 20Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"></path>
+          </svg>
+          <h3>Gestión de Redes Sociales</h3>
+          <p>Creamos contenido atractivo y gestionamos tus redes para conectar con tu audiencia.</p>
+        </article>
+        <article class="service-card">
+          <svg class="service-icon" aria-hidden="true" viewBox="0 0 80 80" fill="none">
+            <path d="m18 57-3 12 12-3 36-36-9-9-36 36Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"></path>
+            <path d="m49 26 9 9M20 57l7 7" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+          </svg>
+          <h3>Diseño Gráfico</h3>
+          <p>Desarrollamos piezas visuales profesionales que comunican la esencia de tu marca.</p>
+        </article>
+        <article class="service-card">
+          <svg class="service-icon" aria-hidden="true" viewBox="0 0 80 80" fill="none">
+            <path d="M18 18h44l10 18-32 30L8 36l10-18Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"></path>
+            <path d="m18 18 22 48 22-48M8 36h64M29 18 20 36M51 18l9 18" stroke="currentColor" stroke-width="5" stroke-linejoin="round"></path>
+          </svg>
+          <h3>Branding</h3>
+          <p>Construimos y fortalecemos la identidad de tu marca para destacar de la competencia.</p>
+        </article>
+        <article class="service-card">
+          <svg class="service-icon" aria-hidden="true" viewBox="0 0 80 80" fill="none">
+            <rect x="11" y="16" width="58" height="40" rx="5" stroke="currentColor" stroke-width="5"></rect>
+            <path d="M31 67h18M40 56v11" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+          </svg>
+          <h3>Desarrollo Web</h3>
+          <p>Diseñamos páginas web modernas, funcionales y responsivas adaptadas a tu negocio.</p>
+        </article>
+        <article class="service-card">
+          <svg class="service-icon" aria-hidden="true" viewBox="0 0 80 80" fill="none">
+            <path d="M14 62h52" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M20 62V44M40 62V34M60 62V20" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+            <path d="m16 27 15-12 13 10 18-18" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M54 7h8v8" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <h3>Publicidad Digital</h3>
+          <p>Creamos y gestionamos campañas en Google Ads, Facebook Ads e Instagram Ads.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-title">
+      <img class="cta-image" src="assets/rocket-growth.jpg" alt="Cohete despegando con gráfico de crecimiento">
+      <div class="cta-content">
+        <h2 id="cta-title">Tu marca merece <span>destacar</span></h2>
+        <p>Solicita una asesoría gratuita y descubre cómo podemos ayudarte a llevar tu negocio al siguiente nivel.</p>
+        <a class="primary-button" href="#formulario">
+          Solicitar asesoría ahora
+          <span aria-hidden="true">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="testimonials-section" id="clientes" aria-labelledby="testimonials-title">
+      <div class="section-heading">
+        <h2 id="testimonials-title">Lo que dicen nuestros clientes</h2>
+      </div>
+
+      <div class="testimonials-wrap" aria-live="polite">
+        <article class="testimonial-card is-active">
+          <div class="avatar avatar-one" aria-hidden="true">MR</div>
+          <div>
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>Gracias a NEXA Creative mejoramos nuestra presencia digital y logramos conectar mejor con nuestros clientes. Su equipo nos ayudó a ordenar nuestra comunicación y hacer campañas más efectivas.</p>
+            <strong>María Rodríguez</strong>
+            <small>Gerente de Marketing</small>
+          </div>
+        </article>
+
+        <article class="testimonial-card is-active">
+          <div class="avatar avatar-two" aria-hidden="true">CM</div>
+          <div>
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>El profesionalismo y la creatividad de NEXA Creative superaron nuestras expectativas. Ahora nuestra marca se ve más moderna y nuestros resultados han mejorado mucho.</p>
+            <strong>Carlos Mendoza</strong>
+            <small>Director Comercial</small>
+          </div>
+        </article>
+      </div>
+
+      <div class="slider-dots" aria-hidden="true">
+        <span class="dot is-current"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <section class="thanks-section" id="gracias" aria-labelledby="thanks-title" hidden>
+      <div class="thanks-visual" aria-hidden="true">
+        <div class="envelope">
+          <span class="check">✓</span>
+        </div>
+      </div>
+
+      <div class="thanks-copy">
+        <h2 id="thanks-title">¡Gracias por registrarte!</h2>
+        <p><strong>Hemos recibido tu información correctamente.</strong></p>
+        <p>Uno de nuestros asesores revisará tus datos y se pondrá en contacto contigo para brindarte más información sobre nuestros servicios.</p>
+
+        <div class="social-links" aria-label="Redes sociales">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+
+        <a class="secondary-button" href="#inicio">Volver al inicio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <a class="brand footer-brand" href="#inicio" aria-label="NEXA Creative">
+        <img class="brand-logo footer-logo" src="assets/logo-nexa-creative-footer.png" alt="NEXA Creative">
+      </a>
+
+      <div>
+        <h3>Enlaces rápidos</h3>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#formulario">Contacto</a>
+      </div>
+
+      <div>
+        <h3>Servicios</h3>
+        <a href="#formulario">Marketing Digital</a>
+        <a href="#formulario">Redes Sociales</a>
+        <a href="#formulario">Diseño Gráfico</a>
+        <a href="#formulario">Desarrollo Web</a>
+      </div>
+
+      <div>
+        <h3>Contacto</h3>
+        <p>hola@nexacreative.com</p>
+        <p>+51 999 999 999</p>
+        <p>Lima, Perú</p>
+      </div>
+
+      <div>
+        <h3>Síguenos</h3>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="TikTok">tk</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="copyright">© 2026 NEXA Creative. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
